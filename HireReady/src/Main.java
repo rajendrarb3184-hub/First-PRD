@@ -2,6 +2,10 @@
 public class Main {
 
     public static void main(String[] args) {
+
+        System.out.println("================================================");
+        System.out.println("        CAMPUS PLACEMENT APPLICATION REPORT");
+        System.out.println("================================================");
         // Student Profile
 
         String candidateName = "Aarav";
@@ -87,6 +91,8 @@ public class Main {
         System.out.println("Next Action             : "
                 + (applicationEligible ? "Submit the company application"
                         : "Improve eligibility and apply later"));
+
+        System.err.println("========================================================");
 
     }
 }
